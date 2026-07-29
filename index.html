@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seagata A. P. Barus // Graduate Research & Technical Artifacts</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,600;0,800;0,900;1,800&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/norwester@5.0.1/index.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'main-black': '#212732',
+                        'beige-cream': '#ebe4a2',
+                        'bone-white': '#fffcf0',
+                        'alert-red': '#ed3237',
+                        'accent-blue': '#456fff',
+                    },
+                    fontFamily: {
+                        header: ['Norwester', 'Raleway', 'Arial Black', 'sans-serif'],
+                        body: ['Gill Sans', 'Gill Sans MT', 'Calibri', 'sans-serif'],
+                        mono: ['Space Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="min-h-screen flex flex-col p-3 md:p-6 text-main-black selection:bg-alert-red selection:text-bone-white">
+
+    <header class="w-full bg-bone-white border-2 border-alert-red mb-5 p-4 shadow-sm relative bg-main-black">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-12 h-12 bg-alert-red flex items-center justify-center text-bone-white font-norwester text-2xl border border-main-black">
+                    LCB
+                </div>
+                <div>
+                    <span class="font-mono text-[11px] text-alert-red tracking-widest font-bold block uppercase">
+                        Data Scientist; AI/ML & Network Engineer; Illustrator
+                    </span>
+                    <h1 class="font-norwester text-2xl md:text-3xl uppercase text-beige-cream tracking-wide">
+                        Seagata Ade Pratama Barus
+                    </h1>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2 text-s font-mono">
+                <div class="border border-alert-red px-3 py-1 bg-bone-white" id="systemClock">
+                    00:00:00 UTC
+                </div>
+            </div>
+
+        </div>
+        <div class="technical-divider mt-4"></div>
+    </header>
+
+    <div class="container mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 flex-grow">
+        <aside class="lg:col-span-4 flex flex-col gap-5">
+            <section class="bg-bone-white border-2 border-main-black p-5 box-corner-accent shadow-sm">
+                <div class="flex justify-between items-center border-b-2 border-alert-red pb-2 mb-4">
+                    <h2 class="font-norwester text-lg uppercase text-main-black flex items-center gap-2">
+                        <span class="w-2 h-2 bg-alert-red inline-block"></span>
+                        PROFILE
+                    </h2>
+                    <div class="flex items-center gap-2">
+                        <button id="langToggleBtn" onclick="toggleLanguage()"
+                            class="font-mono text-[10px] bg-main-black text-bone-white border border-alert-red px-2 py-0.5 hover:bg-alert-red hover:text-bone-white font-bold transition-colors cursor-pointer">
+                            TL to ENG
+                        </button>
+                        <span class="font-mono text-[11px] text-main-black opacity-70">ID: SEAGATA</span>
+                    </div>
+                </div>
+
+                <div
+                    class="mb-4 text-xs md:text-sm leading-relaxed border-l-2 border-alert-red pl-3 py-1 bg-beige-cream/20">
+                    <p id="bioText" class="font-semibold text-main-black"
+                        style="text-align: justify; text-justify: inter-word; hyphens: auto;">
+                        Mahasiswa Magister Informatika dengan fokus riset Data Science dan Artificial Intelligence.
+                        Memiliki latar belakang praktis dalam administrasi sistem Linux dan infrastruktur jaringan.
+                        Menguasai pemrosesan data, pemodelan Machine Learning, serta pengintegrasian LLM dan Vector
+                        Database berbasis Python. Berfokus pada analisis dan riset terapan yang menghubungkan arsitektur
+                        jaringan dengan inteligensi data.
+                    </p>
+                </div>
+
+                <div class="border-t border-alert-red/40 pt-3 mt-4 space-y-3 font-mono text-xs">
+                    <div>
+                        <span class="text-alert-red font-bold block">ACADEMIC DEGREES</span>
+                        <span class="text-main-black font-bold">M.Kom. in Informatics</span> — Telkom University
+                        <span class="block text-gray-600 text-[11px]">Focus: Data Science (Feb 2026 - Now)</span>
+                        <span class="text-main-black font-bold">S.Kom. in Informatics</span> — Telkom University <br>
+                        <span class="text-gray-600 text-[11px]">Focus: Computer Vision (Sept 2021 - Aug 2025)</span>
+                        <span class="text-main-black font-bold">Computer Engineering Network</span> — SMK Telkom
+                        Makassar
+                        <span class="text-gray-600 text-[11px]">(July 2018 - May 2021)</span>
+                    </div>
+
+
+                    <div>
+                        <span class="text-alert-red font-bold block">TECHNICAL ROLES & PRACTICAL EXPERIENCE</span>
+                        <ul class="list-none text-gray-800 space-y-1 text-[11px] mt-1">
+                            <li class="border-b border-gray-200 pb-1"><strong class="text-main-black">IT
+                                    Administrator</strong> — TNI Mako Lanal Kendari (Jul 2024 – Aug 2024)</li>
+                            <li class="border-b border-gray-200 pb-1"><strong class="text-main-black">Head of Network
+                                    Division</strong> — CCI Telkom University (Jan 2023 – Dec 2023)</li>
+                            <li><strong class="text-main-black">Tech Support</strong> — PT PLN (Persero) (Jan 2020 – Mar
+                                2020)</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <span class="text-alert-red font-bold block">CORE TECHNICAL SKILLS</span>
+                        <div class="flex flex-wrap gap-1 mt-1.5">
+                            <span class="tag-badge bg-beige-cream/70 text-main-black">Python</span>
+                            <span class="tag-badge bg-beige-cream/70 text-main-black">AI</span>
+                            <span class="tag-badge bg-beige-cream/70 text-main-black">ML</span>
+                            <span class="tag-badge bg-beige-cream/70 text-main-black">Evolutionary Algorithm</span>
+                            <span class="tag-badge bg-beige-cream/70 text-main-black">Computer Vision</span>
+                            <span class="tag-badge bg-beige-cream/70 text-main-black">Data Science</span>
+                            <span class="tag-badge bg-beige-cream/70 text-main-black">Data Analytics</span>
+                            <span class="tag-badge bg-beige-cream/70 text-main-black">Network Engineering</span>
+                            <span class="tag-badge bg-beige-cream/70 text-main-black">Linux Server</span>
+                            <span class="tag-badge bg-beige-cream/70 text-main-black">Reading</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-5 flex flex-col gap-2">
+                    <a href="https://github.com/Seagatal" target="_blank" rel="noopener noreferrer"
+                        onclick="playClickSound()"
+                        class="w-full text-center py-2 px-4 bg-beige-cream border-2 border-main-black font-norwester text-sm text-main-black hover:bg-alert-red hover:text-bone-white transition-colors duration-150 flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                        </svg>
+                        GITHUB REPOSITORY
+                    </a>
+                    <a href="https://www.linkedin.com/in/seagata" target="_blank" rel="noopener noreferrer"
+                        onclick="playClickSound()"
+                        class="w-full text-center py-2 px-4 bg-beige-cream border-2 border-main-black font-norwester text-sm text-main-black hover:bg-alert-red hover:text-bone-white transition-colors duration-150 flex items-center justify-center gap-2">
+                        LINKEDIN
+                    </a>
+                </div>
+            </section>
+
+            <div class="bg-beige-cream/40 border border-alert-red p-4 font-mono text-xs space-y-1">
+                <div class="text-alert-red font-bold flex items-center gap-1">
+                    <span>ℹ️</span> SEAGATA's NOTE
+                </div>
+                <p class="text-gray-800 text-[11px] leading-relaxed">
+                    Click any item to inspect, I.E. Inspect Dossier.
+                </p>
+            </div>
+
+        </aside>
+
+        <main class="lg:col-span-8 flex flex-col gap-5">
+
+            <section class="bg-bone-white border-2 border-main-black p-4 shadow-sm">
+                <div class="flex flex-col sm:flex-row justify-between items-stretch sm:items-center gap-3 mb-4">
+                    <div class="relative flex-grow">
+                        <input type="text" id="searchInput"
+                            placeholder="Search by paper title, technology stack, or research ID..."
+                            class="w-full bg-bone-white border-2 border-main-black px-3 py-2 text-xs md:text-sm font-mono focus:outline-none focus:border-alert-red transition-colors"
+                            onkeyup="filterArtifacts()">
+                        <span class="absolute right-3 top-2.5 text-xs font-mono text-gray-500">SEARCH</span>
+                    </div>
+
+                    <div
+                        class="font-mono text-xs border border-alert-red px-3 py-2 bg-main-black text-bone-white flex items-center justify-between gap-2">
+                        <span>ENTRIES:</span>
+                        <span id="artifactCount" class="font-bold text-beige-cream">0</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2 text-xs font-mono">
+                    <button
+                        class="tab-btn active px-3 py-1.5 border border-alert-red font-bold hover:bg-alert-red transition-all"
+                        onclick="setCategory('all', this)">
+                        ALL ARTIFACTS
+                    </button>
+                    <button
+                        class="tab-btn px-3 py-1.5 border border-alert-red font-bold hover:bg-alert-red transition-all"
+                        onclick="setCategory('ai-ml', this)">
+                        AI & MACHINE LEARNING
+                    </button>
+                    <button
+                        class="tab-btn px-3 py-1.5 border border-alert-red font-bold hover:bg-alert-red transition-all"
+                        onclick="setCategory('data', this)">
+                        DATA SCIENCE / ANALYTICS
+                    </button>
+                    <button
+                        class="tab-btn px-3 py-1.5 border border-alert-red font-bold hover:bg-alert-red transition-all"
+                        onclick="setCategory('network', this)">
+                        NETWORK & FORENSICS
+                    </button>
+                    <button
+                        class="tab-btn px-3 py-1.5 border border-alert-red font-bold hover:bg-alert-red transition-all"
+                        onclick="setCategory('others', this)">
+                        OTHERS
+                    </button>
+                </div>
+            </section>
+
+            <section id="artifactsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></section>
+
+            <div id="noResults" class="hidden bg-bone-white border-2 border-alert-red p-8 text-center font-mono">
+                <p class="text-alert-red font-bold text-base mb-1">NO MATCHING RESEARCH ARTIFACTS FOUND</p>
+                <p class="text-xs text-main-black">Adjust query keywords or switch to "ALL ARTIFACTS" to reset catalog
+                    view.</p>
+            </div>
+
+        </main>
+    </div>
+
+    <div id="dossierModal"
+        class="fixed inset-0 bg-main-black/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div
+            class="bg-bone-white border-4 border-alert-red max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 relative box-corner-accent shadow-2xl">
+
+            <button onclick="closeModal()"
+                class="absolute top-4 right-4 bg-alert-red text-bone-white font-mono font-bold px-3 py-1 text-xs hover:bg-main-black border border-main-black">
+                ✕ CLOSE
+            </button>
+
+            <div class="border-b-2 border-alert-red pb-3 mb-4 pr-16">
+                <span id="modalCode" class="font-mono text-xs text-alert-red font-bold block mb-1">[CLASSIFICATION
+                    CODE]</span>
+                <h2 id="modalTitle" class="font-norwester text-2xl uppercase text-main-black leading-tight">Project
+                    Title</h2>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 font-mono text-xs bg-beige-cream/40 p-3 border border-alert-red/50 mb-4">
+                <div><span class="text-alert-red font-bold">CATEGORY:</span> <span id="modalCategory">-</span></div>
+                <div><span class="text-alert-red font-bold">TYPE:</span> <span id="modalStatus">-</span></div>
+                <div><span class="text-alert-red font-bold">Tags:</span> <span id="modalStack">-</span></div>
+                <div><span class="text-alert-red font-bold">DATE:</span> <span id="modalDate">-</span></div>
+            </div>
+
+            <div id="modalSections" class="space-y-4 text-sm leading-relaxed mb-6"></div>
+
+            <div id="bibtexContainer" class="hidden mb-6">
+                <h3 class="font-norwester font-bold text-alert-red uppercase text-sm mb-1">CITATION (BIBTEX)</h3>
+                <pre id="modalBibtex"
+                    class="bg-main-black text-beige-cream p-3 font-mono text-[11px] overflow-x-auto border border-alert-red"></pre>
+                <button onclick="copyBibtex()"
+                    class="mt-2 text-xs font-mono text-alert-red underline font-bold hover:text-main-black">
+                    COPY BIBTEX CITATION TO CLIPBOARD
+                </button>
+            </div>
+
+            <div class="flex flex-wrap gap-3 border-t-2 border-alert-red pt-4">
+                <a id="modalRepoBtn" href="#" target="_blank" rel="noopener noreferrer"
+                    class="px-4 py-2 bg-alert-red text-bone-white font-norwester text-sm uppercase hover:bg-main-black border border-main-black transition-colors">
+                    OPEN REPOSITORY/FILE (PDF)
+                </a>
+                <a id="modalPaperBtn" href="#" target="_blank" rel="noopener noreferrer"
+                    class="px-4 py-2 bg-beige-cream text-main-black font-norwester text-sm uppercase hover:bg-accent-blue hover:text-bone-white border border-main-black transition-colors">
+                    READ SOURCE
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="toast"
+        class="fixed bottom-5 right-5 bg-alert-red text-bone-white font-mono text-xs px-4 py-2 border-2 border-main-black hidden shadow-lg z-50">
+        NOTIFICATION MESSAGE
+    </div>
+
+    <script>
+        const artifacts = [
+            {
+                id: 'ART-01',
+                code: 'SNA-01',
+                title: 'Ukraine Conflict Twitter Analysis Using NetworkX',
+                category: 'data',
+                categoryLabel: 'Social Network Analysis',
+                status: 'Assignment',
+                stack: 'Social Network Analysis, Python, Twitter, Social Media',
+                date: '06/2025',
+                summary: 'Social Network Analysis (SNA) and NLP-driven community detection of 10,874 Twitter users discussing the 2022 Russo-Ukrainian war, evaluating multi-metric centrality and discourse fragmentation.',
+                sections: [
+                    {
+                        title: 'I. ABSTRACT',
+                        content: `This report details the analysis of a Twitter or X dataset concerning conversations on X surrounding the Russo-Ukrainian conflict in 2022. Utilizing data sourced from Kaggle, which was originally collected from twitter, this study focuses on the network structure of user interactions, specifically replies, to determine the most influential people. The dataset is preprocessed to extract user interactions (source and target), forming a directed graph network using NetworkX, to find the most influential people, and then do community detection using Louvain and K-means Clustering. The analysis reveals a sparsely connected network, suggesting interactions primarily occur within smaller, potentially isolated groups or that users do not engage broadly across the entire conversation space; the community detected from the dataset incur that the majority of the tweets are condemning Russia, supporting Ukraine, and discussing while giving the updates regarding the war, the participants are from across the globe using various language to react and giving info/opinion regarding the war. The main limitations of the analysis being restricted to a single day's data due to computational constraints.`
+                    },
+                    {
+                        title: 'II. CONCLUSION',
+                        content: `This project focused on identifying influential users within a Twitter reply network related to the Ukraineconflict using various centrality methods for analysis. The analysis operated on a network constructed from single-day data, revealing many participants (10,874 nodes/users) but very sparse overall connectivity (10,282 edges/connection). By calculating and visualizing centrality scores, the study successfully highlighted nodes representing users with significant direct engagement (high In-Degree) and/or broader network influence (high PageRank) and many more. These influential actors operate within a fragmented landscape characterized by distinct community clusters. Although constrained by the temporal scope of the project being only for a single day, the findings demonstrate the utility of centrality analysis in pinpointing key voices within large-scale online conversations and suggest that influence in this context is often localized within specific network communities, or around a main actor in this regard the president of Ukraine himself.
+Community detection in this project found a diverse kind of communities that dwell in these conflicts, some are pro-Ukraine; some are condemning Russia; and some are discussing the war and giving updates. The 2 approaches of community detection lead to a different result, where Louvain helps demarcate the user into community (user centric), and K-means help demarcate the tweets into community (tweet centric). Resulting in these conclusions:
+1. The discourse is significantly fragmented. The community is often separated by language and national identity leading into a different conversational sphere.
+2. Inside the sphere mentioned above, the conversation within each sphere is varied, filled with personal analysis and narrative. It can be biased into an echo chamber, helped by hashtags to further reinforce the dominant viewpoint within each group.`
+                    }
+                ],
+                bibtex: ``,
+                repoUrl: 'https://github.com/Seagata0/Ukraine-Conflict-Tweets-SNA',
+                paperUrl: 'https://github.com/Seagata0/Ukraine-Conflict-Tweets-SNA/blob/cf3466683b61815f56d29bdcb78bc8e1ed876285/Project%20Ukraine%20Conflict%20Twitter.pdf'
+            },
+            {
+                id: 'ART-02',
+                code: 'CV-01',
+                title: 'Anime AI-Generated Artwork Detector Using MobileNetV3Large',
+                category: 'ai-ml',
+                categoryLabel: 'Computer Vision',
+                status: 'Assignment',
+                stack: 'Python, CNN, GenAI, Classification',
+                date: '12/2024',
+                summary: 'Detecting Anime AI Generated Artwork using CNN Pre-trained model (MobileNetV3Large)',
+                sections: [
+                    {
+                        title: 'I. ABSTRACT',
+                        content: 'Melakukan klasifikasi pada Anime AI-Generated Artwork dengan menggunakan feature extraction berupa Gabor Filter, Local Binary Pattern, dan Feature Maps. Model CNN yang digunakan ialah MobileNetV3Large dengan input layer yang dinaikkan menjadi 560 ✕ 560 dan 2 layer atas yang di modif sedikit, dataset yang digunakan dikumpulkan dari berbagai gambar populer dengan sumber, rentang waktu, dan artstyle yang beragam menghasilkan akurasi 81%.'
+                    },
+                    {
+                        title: 'II. METHODOLOGY',
+                        content: `Read the PDF.`
+                    },
+                    {
+                        title: 'III. RESULT',
+                        content: 'Accuracy: 81%; For detailed result Read the PDF.'
+                    }
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Anime-AI-Art-Detector',
+                paperUrl: 'https://github.com/Seagata0/Anime-AI-Art-Detector/blob/5cd15df792a18afcadbeafa7293c6a3023e2975f/Anime%20AI-Generated%20Artwork%20Detector%20Using%20MobileNetV3Large%20(ID).pdf'
+            },
+            {
+                id: 'ART-03',
+                code: 'AI-01',
+                title: 'Herta Audio Model & LLM Finetuning',
+                category: 'ai-ml',
+                categoryLabel: 'GenAI & LLM',
+                status: 'Final Project of GenAI Class',
+                stack: 'Python, LLM, SVC, Finetuning, GenAI, Audio',
+                date: '06/2025',
+                summary: 'Training SVC model for Audio generation, based on The Herta JP voice, from the game Honkai Star Rail. Finetuning LLM with The Herta manually crafted Dataset. Creating The Herta Telegram Chatbot & Discord Bot. The chatbot code is private since I have my API Key there.',
+                sections: [
+                    {
+                        title: 'I. Audio Result',
+                        content: 'In Github.'
+                    },
+                    {
+                        title: 'II. LLM Result',
+                        content: 'Below Are the screenshot from Telegram and Discord \n\n ![Screenshot 1: Telegram Herta Bot](tele.png)\n ![Screenshot 2: Discord Herta Bot](Dc.png)'
+                    }
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/TheHertaVtuber',
+                paperUrl: ''
+            },
+            {
+                id: 'ART-04',
+                code: 'CV-02',
+                title: 'Plant Disease Detection using-SAM 2 and Ensembled CNN',
+                category: 'ai-ml',
+                categoryLabel: 'Computer Vision',
+                status: 'Final Assignment',
+                stack: 'Python, CNN, Segmentation, Classification',
+                date: '06/25',
+                summary: 'My Final Assignment for Bachelors Degree in Informatics',
+                sections: [
+                    {
+                        title: 'I. Abstract',
+                        content: 'Detecting plant diseases in field images is hampered by complex backgrounds (many other objects beside the leaf) that prevent CNN models from achieving good accuracy. This thesis addresses this issue by proposing a two-stage method on a dataset of 9,047 images from the FieldPlant dataset that has been developed, consists of cassava, corn, and tomato. The first stage uses the pretrained Segment Anything Model 2 (SAM2) for leaf segmentation, followed by a classification stage using ensemble stacking that combines three pretrained models (EfficientNetB0, MobileNetV3Large, DenseNet201) that have been fine- tuned and modified, with random forest as the meta-learner. Test results show good performance with an accuracy of 90.37% on the segmented test data. In conclusion, the proposed method has proven to improve system robustness, validated by its ability to achieve an accuracy of 82.71% when tested on original (unsegmented) field images, demonstrating its potential for real-world implementation'
+                    },
+                    {
+                        title: 'II. Content',
+                        content: 'Read the PDF.'
+                    }
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Plant-Disease-Detection-using-SAM-2-and-Ensembled-CNN/tree/main',
+                paperUrl: 'https://github.com/Seagata0/Plant-Disease-Detection-using-SAM-2-and-Ensembled-CNN/blob/75f07adcbdfbe7914418a456f69618f18a963376/Plant%20Disease%20Detection%20using%20SAM%202%20and%20Ensembled%20CNN.pdf'
+            },
+            {
+                id: 'ART-05',
+                code: 'LR-01',
+                title: 'Literature Review - Integrating Personality and Social Networks A Meta-Analysis of Personality, Network Position, and Work Outcomes in Organizations',
+                category: 'others',
+                categoryLabel: 'Literature Review',
+                status: 'Assignment',
+                stack: 'Big Five Traits, Personality, Microsoft Word',
+                date: '02/2025',
+                summary: 'Reviews how individual personality traits and social network positions determine organizational performance and career success. The meta-analysis integrates structural advantage theory with psychological personality frameworks.',
+                sections: [
+                    {
+                        title: 'I. Abstract',
+                        content: 'This review analyzes the intersection of individual personality traits, social network positions, and workplace performance. It synthesizes meta-analytic data connecting Self-Monitoring and Big Five traits to network centrality metrics. The analysis differentiates expressive emotional connections from instrumental workflow relationships. Findings confirm that personality drives network position, which directly influences career success and job performance.'
+                    },
+                    {
+                        title: 'II. Objectives',
+                        content: '- Determine how personality traits predict specific network positions. \n- Compare Indegree Centrality and Brokerage positions in explaining job performance and career growth. \n- Evaluate the combined effect of personality traits and network positions on work outcomes.  '
+                    },
+                    {
+                        title: 'III. Data Acquisition',
+                        content: '- The study gathers empirical data through targeted keyword searches across academic literature databases. \n- Researchers manually inspect prominent management and social network journals. \n- The process incorporates unpublished dissertation data and direct author query responses to reduce publication bias.'
+                    },
+                    {
+                        title: 'IV. Analytical Framework',
+                        content: '- Network metrics categorize positions into Indegree Centrality and Brokerage. \n- Network context separates connections into Expressive networks and Instrumental networks. \n- Personality metrics measure High/Low Self-Monitoring alongside Big Five dimensions. \n- Structural path models map trait influences through network positions to job performance and career success. '
+                    },
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Writing/blob/55c4d76ae488eb60c650716d2f8b621209a54cdf/Literature%20Review%20-%20Integrating%20Personality%20and%20Social%20Networks%20A%20Meta-Analysis%20of%20Personality%2C%20Network%20Position%2C%20and%20Work%20Outcomes%20in%20Organizations.pdf',
+                paperUrl: 'https://pubsonline.informs.org/doi/10.1287/orsc.2015.0972'
+            }, {
+                id: 'ART-06',
+                code: 'SW-01',
+                title: 'My Catatan Pintar',
+                category: 'others',
+                categoryLabel: 'Software',
+                status: 'Project',
+                stack: 'Laravel, Flutter, Java, Mobile App, Web App',
+                date: '30/2024',
+                summary: 'A Productivity App',
+                sections: [
+                    {
+                        title: 'About',
+                        content: 'A Laravel & Flutter based productivity app with MD note taking, Pomodor Timer, Spotify Integration, Password manager, Etc. The screenshot is lost in time, and I dont want to install php & blade for capturing a new one.'
+                    },
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Fikri645/my-catatan-pintar',
+                paperUrl: ''
+            }, {
+                id: 'ART-07',
+                code: 'SW-02',
+                title: 'Yuuka - Double Entry Accounting General Ledger',
+                category: 'others',
+                categoryLabel: 'Software',
+                status: 'Project',
+                stack: 'Java, DB, OOP',
+                date: '30/2024',
+                summary: 'A General Ledger app for Accountant',
+                sections: [
+                    {
+                        title: 'About',
+                        content: 'A Java based accounting software for managing journal entry and doing accounting work. The screenshot is lost in time, and I dont want to install java IDE for capturing a new one.'
+                    },
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Yuuka-Double-Entry-Accounting-General-Ledger',
+                paperUrl: ''
+            },
+            {
+                id: 'ART-08',
+                code: 'SEC-01',
+                title: 'Phishing Email Detection Using Machine Learning',
+                category: 'network',
+                categoryLabel: 'Cyber Security',
+                status: 'Project',
+                stack: 'Cyber Security, Machine Learning, Python',
+                date: '2024',
+                summary: 'Evaluates machine learning models for phishing email detection using TF-IDF feature extraction. Support Vector Machine achieves 96.65% classification accuracy.',
+                sections: [
+                    {
+                        title: 'I. Abstract',
+                        content: 'This study implements an automated phishing email classification pipeline using Scikit-Learn. The system detects malicious emails by processing natural language text features. \n- Train four distinct machine learning classifiers on preprocessed email text. \n- Balance class distribution between safe and phishing emails using random undersampling. \n- Measure classification accuracy and average execution time for each pipeline.  .'
+                    },
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Intelligent-Security-System-Project/tree/main',
+                paperUrl: 'https://github.com/Seagata0/Intelligent-Security-System-Project/blob/3c9e16863114e97f575db1e98f9cfd3984b65b54/Proj.1%20-%20Phishing%20Email%20Detection%20Using%20Machine%20Learning.pdf'
+            }, {
+                id: 'ART-09',
+                code: 'SEC-02',
+                title: 'Malware Detection in Network Traffic Data In IoT Using Machine Learning',
+                category: 'network',
+                categoryLabel: 'Cyber Security',
+                status: 'Project',
+                stack: 'Cyber Security, Machine Learning, Python',
+                date: '2024',
+                summary: 'Evaluates machine learning classifiers for IoT malware detection on the IoT-23 network traffic dataset. Scaled XGBoost model achieves 99.85% detection accuracy.',
+                sections: [
+                    {
+                        title: 'I. Abstract',
+                        content: `**Abstract:** This project implements an intrusion detection system targeting IoT network traffic telemetry using the Stratosphere Laboratory IoT-23 dataset. The study benchmarks multiple supervised and unsupervised machine learning algorithms to classify benign vs. malicious network flows.\n\n**Core Objectives:**\n- Process high-volume IoT network flow telemetry.\n- Benchmark 5 distinct algorithms (SVM, Isolation Forest, Random Forest, XGBoost, Gaussian Naïve Bayes).\n- Optimize feature encodings and scale dataset sample size to minimize false positive detection rates.`
+                    },
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Intelligent-Security-System-Project/tree/main',
+                paperUrl: 'https://github.com/Seagata0/Intelligent-Security-System-Project/blob/3c9e16863114e97f575db1e98f9cfd3984b65b54/Proj.2%20-%20Malware%20Detection%20in%20Network%20Traffic%20Data%20In%20IoT%20Using%20Machine%20Learning.pdf'
+            }, {
+                id: 'ART-10',
+                code: 'SEC-03',
+                title: 'DVWA Pen Testing',
+                category: 'network',
+                categoryLabel: 'Cyber Security',
+                status: 'Assignment',
+                stack: 'Cyber Security',
+                date: '2024',
+                summary: 'Doing Pen Testing on DVWA (Damn Vulnerable Web Application)',
+                sections: [
+                    {
+                        title: 'Abstract',
+                        content: `Just a guide to do it.`
+                    },
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Writing/blob/b4ec47192a85291dea79cfaff9c0c13a1c94cc78/DVWA%20Pen%20Testing.pdf',
+                paperUrl: ''
+            }, {
+                id: 'ART-11',
+                code: 'SEC-04',
+                title: 'Forensic Manual Book',
+                category: 'network',
+                categoryLabel: 'Forensic',
+                status: 'Guide Book',
+                stack: 'Forensic',
+                date: '2025',
+                summary: 'Manual book for forensics preparation using SIFT Workstation, The Sleuth Kit (TSK) & Plaso',
+                sections: [
+                    {
+                        title: 'ABOUT',
+                        content: `Just a Manual book for Forensic.`
+                    },
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Writing/blob/b4ec47192a85291dea79cfaff9c0c13a1c94cc78/DVWA%20Pen%20Testing.pdf',
+                paperUrl: ''
+            }, {
+                id: 'ART-12',
+                code: 'CV-03',
+                title: 'Bisindo Classification Using MobileNetV2',
+                category: 'ai-ml',
+                categoryLabel: 'Computer Vision',
+                status: 'Assignment',
+                stack: 'Python, CNN, Classification',
+                date: '12/2024',
+                summary: 'Detecting Bisindo using CNN Pre-trained model (MobileNetV2)',
+                sections: [
+                    {
+                        title: 'ABOUT',
+                        content: 'A small project to classify bisindo language in form of image into a character.'
+                    },
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Bisindo-Classification-Using-MobileNetV2',
+                paperUrl: ''
+            },
+            {
+                id: 'ART-13',
+                code: 'AI-02',
+                title: 'Golden-Ratio Firefly Optimization for Dynamic Tuning Granularity on Weight-Decomposed Low-Rank Adaptation',
+                category: 'network',
+                categoryLabel: 'Evolutionary Algorithm',
+                status: 'Proposal',
+                stack: 'Python, PyTorch, DoRA, LLM PEFT, Firefly Algorithm, Golden Ratio',
+                date: '6/2026',
+                summary: 'esearch proposal introducing a Golden-Ratio guided Firefly Algorithm to dynamically automate layer-by-layer rank assignment in Weight-Decomposed Low-Rank Adaptation (DoRA) for LLMs.',
+                sections: [
+                    {
+                        title: 'I. ABSTRACT & OBJECTIVES',
+                        content: `**Abstract:** Low-Rank Adaptation (LoRA) and Weight-Decomposed Low-Rank Adaptation (DoRA) traditionally rely on static, uniform rank assignments across transformer layers, leading to redundant trainable parameters. This proposal introduces a metaheuristic framework combining the Firefly Algorithm with a Golden-Ratio randomization decay schedule to dynamically search optimal directional ranks per layer, targeting parameter reduction while preserving LLM learning capacity.`
+                    },
+                    {
+                        title: 'II. PROPOSED METHODOLOGY',
+                        content: `- **Golden-Ratio Guided Firefly Decay:** Replaces standard randomization scaling $\\alpha$ with a golden-ratio ($\\Phi = \\frac{1+\\sqrt{5}}{2}$) decay term $\\alpha_0 (\\frac{1}{\\Phi})^t$ to shift from global exploration to precise local exploitation.\n- **Search Space Encoding:** Encodes LLM layer rank configurations into firefly position vectors; setting directional rank $r=0$ updates only the magnitude component for non-critical layers.\n- **Evaluation Benchmarks:** Planned evaluation across LLaMA, Qwen, and Gemma models on commonsense reasoning datasets (BoolQ, PIQA, HellaSwag, ARC).`
+                    }
+                ],
+                bibtex: `@unpublished{barus2026goldenratio,\n  title={Golden-Ratio Firefly Optimization for Dynamic Tuning Granularity on Weight-Decomposed Low-Rank Adaptation},\n  author={Barus, Seagata Ade Pratama},\n  note={Research Proposal Draft, Telkom University},\n  year={2026}\n}`, repoUrl: 'https://github.com/Seagata0/Writing/blob/62415470ecba2a42d6f0104cfe4b963b8710dc9e/Golden-Ratio%20Firefly%20Optimization%20for%20Dynamic%20Tuning%20Granularity%20on%20Weight-Decomposed%20Low-Rank%20Adaptation.pdf',
+                paperUrl: ''
+            },
+            {
+                id: 'ART-14',
+                code: 'DS-01',
+                title: 'Jakarta Weather & Air Quality Analysis and Forecasting using Meteorological Data',
+                category: 'data',
+                categoryLabel: 'Data Science',
+                status: 'Assignment',
+                stack: 'Python, Scikit-Learn, XGBoost, Random Forest, SARIMAX, Differential Evolution',
+                date: '6/2026',
+                summary: 'Time-series forecasting of next-day PM2.5 levels in Jakarta using 756 meteorological logs. DE-Optimized Random Forest achieved RMSE of 46.11 µg/m³, demonstrating weather data alone is insufficient for healthcare scheduling.',
+                sections: [
+                    {
+                        title: 'I. ABSTRACT & OBJECTIVES',
+                        content: `**Abstract:** Investigates whether local meteorological data can reliably forecast next-day PM2.5 air quality in Jakarta to schedule outdoor hospital patient therapies. Benchmarking time-series and ML models (SARIMAX, Random Forest, XGBoost, SVR, MLP, LSTM) tuned via Differential Evolution and Firefly algorithms, DE-Optimized Random Forest achieved the best RMSE (46.11 µg/m³). However, predictions remain too inconsistent to satisfy WHO pollution guidelines, proving weather alone is insufficient without exogenous emission data.`
+                    },
+                    {
+                        title: 'II. SYSTEM ARCHITECTURE & METHODOLOGY',
+                        content: `- Ingested 756 daily Jakarta meteorological observations from the World Weather Repository dataset up to June 2026.\n- Evaluated stationarity via ADF (-8.7687) and KPSS tests; engineered 53 seasonal and atmospheric features.\n- Benchmark models: Multiple Linear Regression (baseline), SARIMAX, SVR, MLP, LSTM, XGBoost, and Random Forest.\n- Applied Differential Evolution (DE) and Firefly Algorithm for hyperparameter optimization.`
+                    }
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Writing/blob/62415470ecba2a42d6f0104cfe4b963b8710dc9e/Jakarta%20Weather%20%26%20Air%20Quality%20Analysis%20and%20Forecasting%20using.pdf',
+                paperUrl: ''
+            },
+            {
+                id: 'ART-15',
+                code: 'Net-01',
+                title: 'Bandwidth Dynamic Management',
+                category: 'network',
+                categoryLabel: 'Network',
+                status: 'Assignment',
+                stack: 'Python, Bilevel Optimization, Network Telemetry',
+                date: '3/2026',
+                summary: 'A Python-based dynamic bandwidth allocation engine using bilevel optimization to dynamically reallocate Mikrotik router bandwidth limits based on real-time network telemetry and application QoS needs.',
+                sections: [
+                    {
+                        title: 'ABOUT',
+                        content: 'Solves network congestion in multi-user residential and enterprise environments where static equal bandwidth division fails application-specific QoS requirements (e.g., low-latency gaming vs. high-throughput downloads). Implements a Python automation engine that queries Mikrotik router telemetry via SNMP/API and solves a data-driven bilevel network utility maximization problem in 1-second cycles.'
+                    },
+                ],
+                bibtex: '',
+                repoUrl: 'https://github.com/Seagata0/Writing/blob/62415470ecba2a42d6f0104cfe4b963b8710dc9e/Bandwidth%20Dynamic%20Managemen.pdf',
+                paperUrl: ''
+            }
+        ];
+
+        let activeCategory = 'all';
+        let currentLang = 'id';
+
+        const bioData = {
+            id: "Mahasiswa Magister Informatika dengan fokus riset Data Science dan Artificial Intelligence. Memiliki latar belakang praktis dalam administrasi sistem Linux dan infrastruktur jaringan. Menguasai pemrosesan data, pemodelan Machine Learning, serta pengintegrasian LLM dan Vector Database berbasis Python. Berfokus pada analisis dan riset terapan yang menghubungkan arsitektur jaringan dengan inteligensi data.",
+            en: "Master's student in Informatics focusing on Data Science and Artificial Intelligence research. Possesses a practical background in Linux system administration and network infrastructure. Proficient in data processing, Machine Learning modeling, and Python-based LLM and Vector Database integration. Focused on applied analysis and research bridging network architecture with data intelligence."
+        };
+
+
+        function toggleLanguage() {
+            playClickSound();
+            currentLang = currentLang === 'id' ? 'en' : 'id';
+            const bioEl = document.getElementById('bioText');
+            const btnEl = document.getElementById('langToggleBtn');
+            if (bioEl) {
+                bioEl.innerText = bioData[currentLang];
+            }
+            if (btnEl) {
+                btnEl.innerText = currentLang === 'id' ? 'TL to ENG' : 'TL to IND';
+            }
+        }
+
+        function playClickSound() {
+            try {
+                const ctx = new (window.AudioContext || window.webkitAudioContext)();
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(800, ctx.currentTime);
+                gain.gain.setValueAtTime(0.05, ctx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.05);
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start();
+                osc.stop(ctx.currentTime + 0.05);
+            } catch (e) { }
+        }
+
+        function renderArtifacts(items) {
+            const grid = document.getElementById('artifactsGrid');
+            const noResults = document.getElementById('noResults');
+            const countEl = document.getElementById('artifactCount');
+
+            grid.innerHTML = '';
+            if (countEl) countEl.innerText = items.length;
+
+            if (items.length === 0) {
+                if (noResults) noResults.classList.remove('hidden');
+                return;
+            } else {
+                if (noResults) noResults.classList.add('hidden');
+            }
+
+            items.forEach(item => {
+                const card = document.createElement('article');
+                card.className = 'bg-bone-white border-2 border-alert-red p-4 box-corner-accent flex flex-col justify-between hover:shadow-md transition-shadow';
+                card.innerHTML = `
+          <div>
+            <div class="flex justify-between items-start mb-2 font-mono text-[11px]">
+              <span class="text-alert-red font-bold">[${item.code}]</span>
+              <span class="tag-badge bg-beige-cream/60 text-main-black">${item.categoryLabel}</span>
+            </div>
+            <h3 class="font-norwester text-lg uppercase text-main-black leading-snug mb-2">${item.title}</h3>
+            <p class="text-xs text-main-black/80 mb-3 leading-relaxed">${item.summary}</p>
+            <div class="font-mono text-[11px] text-gray-700 bg-beige-cream/30 p-2 border border-alert-red/30 mb-3">
+              <div><strong class="text-alert-red">TAGS:</strong> ${item.stack}</div>
+              <div><strong class="text-alert-red">DATE:</strong> ${item.date}</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 pt-2 border-t border-alert-red/30">
+            <button onclick="openModal('${item.id}')" class="w-full py-1.5 px-3 bg-beige-cream border border-main-black font-norwester text-xs uppercase hover:bg-alert-red hover:text-bone-white transition-colors">
+              INSPECT DOSSIER
+            </button>
+          </div>
+        `;
+                grid.appendChild(card);
+            });
+        }
+
+        function setCategory(cat, btn) {
+            playClickSound();
+            activeCategory = cat;
+            document.querySelectorAll('.tab-btn').forEach(b => {
+                b.classList.remove('active');
+                b.classList.add('bg-main-black');
+            });
+            btn.classList.add('active');
+            btn.classList.remove('bg-bone-white');
+            filterArtifacts();
+        }
+
+        function filterArtifacts() {
+            const search = document.getElementById('searchInput').value.toLowerCase().trim();
+            const filtered = artifacts.filter(item => {
+                const matchCat = (activeCategory === 'all' || item.category === activeCategory);
+                const matchText = item.title.toLowerCase().includes(search) ||
+                    item.stack.toLowerCase().includes(search) ||
+                    item.code.toLowerCase().includes(search) ||
+                    item.summary.toLowerCase().includes(search);
+                return matchCat && matchText;
+            });
+            renderArtifacts(filtered);
+        }
+
+        function formatSectionContent(content) {
+            if (!content) return '';
+            const lines = content.trim().split('\n');
+            let html = '';
+            let inList = false;
+
+            lines.forEach(line => {
+                const trimmed = line.trim();
+                if (!trimmed) {
+                    if (inList) { html += '</ul>'; inList = false; }
+                    return;
+                }
+
+                if (trimmed.startsWith('![')) {
+                    if (inList) { html += '</ul>'; inList = false; }
+                    const imgHtml = trimmed.replace(/!\[(.*?)\]\((.*?)\)/g,
+                        '<figure class="my-3 border border-alert-red p-1.5 bg-beige-cream/30 box-corner-accent">' +
+                        '<img src="$2" alt="$1" class="w-full h-auto max-h-[350px] object-contain border border-main-black" onerror="this.src=\'https://placehold.co/600x300/ebe4a2/212732?text=Image+Load+Error\'" />' +
+                        '<figcaption class="text-[11px] font-mono text-center text-main-black/80 mt-1.5 font-bold uppercase tracking-wider">$1</figcaption>' +
+                        '</figure>'
+                    );
+                    html += imgHtml;
+                    return;
+                }
+
+                let formattedLine = trimmed.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+
+                if (trimmed.startsWith('- ') || trimmed.startsWith('• ') || trimmed.startsWith('* ')) {
+                    if (!inList) {
+                        html += '<ul class="list-disc list-inside space-y-1 my-1.5 pl-1 text-xs md:text-sm text-main-black">';
+                        inList = true;
+                    }
+                    const bulletText = formattedLine.replace(/^[-•*]\s*/, '');
+                    html += `<li>${bulletText}</li>`;
+                } else {
+                    if (inList) { html += '</ul>'; inList = false; }
+                    html += `<p class="mb-2 text-xs md:text-sm leading-relaxed text-main-black">${formattedLine}</p>`;
+                }
+            });
+
+            if (inList) html += '</ul>';
+            return html;
+        }
+
+        function openModal(id) {
+            playClickSound();
+            const item = artifacts.find(a => a.id === id);
+            if (!item) return;
+
+            document.getElementById('modalCode').innerText = `[${item.code}] // ${item.categoryLabel}`;
+            document.getElementById('modalTitle').innerText = item.title;
+            document.getElementById('modalCategory').innerText = item.categoryLabel;
+            document.getElementById('modalStatus').innerText = item.status;
+            document.getElementById('modalStack').innerText = item.stack;
+            document.getElementById('modalDate').innerText = item.date;
+
+            const modalSections = document.getElementById('modalSections');
+            modalSections.innerHTML = '';
+
+            if (item.sections && Array.isArray(item.sections) && item.sections.length > 0) {
+                item.sections.forEach(sec => {
+                    const secDiv = document.createElement('div');
+                    secDiv.className = 'mb-4';
+                    secDiv.innerHTML = `
+            <h3 class="font-norwester font-bold text-alert-red uppercase text-sm mb-1 flex items-center gap-2">
+              <span class="w-1.5 h-1.5 bg-alert-red inline-block"></span>
+              ${sec.title}
+            </h3>
+            <div class="text-main-black bg-bone-white border-l-2 border-alert-red pl-3 py-1.5">
+              ${formatSectionContent(sec.content)}
+            </div>
+          `;
+                    modalSections.appendChild(secDiv);
+                });
+            }
+
+            const bibtexContainer = document.getElementById('bibtexContainer');
+            if (item.bibtex) {
+                document.getElementById('modalBibtex').innerText = item.bibtex;
+                bibtexContainer.classList.remove('hidden');
+            } else {
+                bibtexContainer.classList.add('hidden');
+            }
+
+            const repoBtn = document.getElementById('modalRepoBtn');
+            if (item.repoUrl) {
+                repoBtn.href = item.repoUrl;
+                repoBtn.classList.remove('hidden');
+            } else {
+                repoBtn.classList.add('hidden');
+            }
+
+            const paperBtn = document.getElementById('modalPaperBtn');
+            if (item.paperUrl) {
+                paperBtn.href = item.paperUrl;
+                paperBtn.classList.remove('hidden');
+            } else {
+                paperBtn.classList.add('hidden');
+            }
+
+            document.getElementById('dossierModal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            playClickSound();
+            document.getElementById('dossierModal').classList.add('hidden');
+        }
+
+        function copyBibtex() {
+            playClickSound();
+            const text = document.getElementById('modalBibtex').innerText;
+
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+
+            showToast('BIBTEX CITATION COPIED TO CLIPBOARD');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.innerText = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3000);
+        }
+
+        function updateClock() {
+            const now = new Date()
+            const gmt7 = now.toLocaleTimeString('en-GB', { timeZone: 'Asia/Jakarta', hour12: false })
+            document.getElementById('systemClock').innerText = `${gmt7} WIB`
+
+        }
+
+        window.onload = function () {
+            renderArtifacts(artifacts);
+            setInterval(updateClock, 1000);
+            updateClock();
+        };
+    </script>
+</body>
+
+</html>

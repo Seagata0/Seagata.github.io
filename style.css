@@ -1,0 +1,104 @@
+:root {
+    --main-black: #212732;
+    --beige-cream: #ebe4a2;
+    --bone-white: #fffcf0;
+    --alert-red: #ed3237;
+    --accent-blue: #456fff;
+}
+
+body {
+    background-color: var(--bone-white);
+    color: var(--main-black);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
+    background-image:
+        radial-gradient(rgba(33, 39, 50, 0.05) 1px, transparent 1px);
+    background-size: 16px 16px;
+}
+
+.font-norwester {
+    font-family: 'Norwester', 'Raleway', 'Arial Black', sans-serif;
+    letter-spacing: 0.05em;
+}
+
+/* Rigid Red Structural Accents */
+.border-red-rigid {
+    border: 2px solid var(--alert-red);
+}
+
+.border-red-double {
+    border: 4px double var(--alert-red);
+}
+
+.box-corner-accent {
+    position: relative;
+}
+
+.box-corner-accent::before {
+    content: '';
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    width: 8px;
+    height: 8px;
+    border-top: 3px solid var(--alert-red);
+    border-left: 3px solid var(--alert-red);
+}
+
+.box-corner-accent::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    right: -4px;
+    width: 8px;
+    height: 8px;
+    border-bottom: 3px solid var(--alert-red);
+    border-right: 3px solid var(--alert-red);
+}
+
+/* Technical Ruler / Divider Line */
+.technical-divider {
+    height: 4px;
+    background: repeating-linear-gradient(90deg,
+            var(--alert-red),
+            var(--alert-red) 6px,
+            transparent 6px,
+            transparent 12px);
+}
+
+/* Custom Scrollbar for Archival Viewers */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bone-white);
+    border-left: 1px solid var(--alert-red);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--alert-red);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--main-black);
+}
+
+.tag-badge {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    border: 1px solid var(--alert-red);
+}
+
+.tab-btn {
+    background-color: var(--main-black);
+    color: var(--bone-white);
+}
+
+.tab-btn.active {
+    background-color: var(--alert-red);
+    color: var(--bone-white);
+}
