@@ -90,7 +90,7 @@ body {
     font-weight: 700;
     text-transform: uppercase;
     padding: 2px 6px;
-    border: 1px solid var(--alert-red);
+    border: 1px solid var(--main-black);
 }
 
 .tab-btn {

@@ -158,6 +158,14 @@
                         </svg>
                         LINKEDIN
                     </a>
+                    <a href="https://t.me/Seagata" target="_blank" rel="noopener noreferrer"
+                        onclick="playClickSound()"
+                        class="w-full text-center py-2 px-4 bg-beige-cream border-2 border-main-black font-norwester text-sm text-main-black hover:bg-alert-red hover:text-bone-white transition-colors duration-150 flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path d="M23.91 3.79L20.3 20.84c-.25 1.21-.98 1.5-2 .94l-5.5-4.07-2.66 2.57c-.3.3-.55.56-1.1.56-.72 0-.6-.27-.84-.95L6.3 13.7l-5.45-1.7c-1.18-.35-1.19-1.16.26-1.75l21.26-8.2c.97-.43 1.9.24 1.53 1.73z"/>
+                        </svg>
+                        Telegram
+                    </a>
                     <a href="#Secret" target="_blank" rel="noopener noreferrer"
                         onclick="playClickSound()"
                         class="w-full text-center py-2 px-4 bg-beige-cream border-2 border-main-black font-norwester text-sm text-main-black hover:bg-alert-red hover:text-bone-white transition-colors duration-150 flex items-center justify-center gap-2">
@@ -698,7 +706,7 @@ Community detection in this project found a diverse kind of communities that dwe
           <div>
             <div class="flex justify-between items-start mb-2 font-mono text-[11px]">
               <span class="text-alert-red font-bold">[${item.code}]</span>
-              <span class="tag-badge bg-beige-cream/60 text-main-black">${item.categoryLabel}</span>
+              <span class="tag-badge bg-main-black text-beige-cream">${item.categoryLabel}</span>
             </div>
             <h3 class="font-norwester text-lg uppercase text-main-black leading-snug mb-2">${item.title}</h3>
             <p class="text-xs text-main-black/80 mb-3 leading-relaxed">${item.summary}</p>
@@ -708,7 +716,7 @@ Community detection in this project found a diverse kind of communities that dwe
             </div>
           </div>
           <div class="flex items-center gap-2 pt-2 border-t border-alert-red/30">
-            <button onclick="openModal('${item.id}')" class="w-full py-1.5 px-3 bg-beige-cream border border-main-black font-norwester text-xs uppercase hover:bg-alert-red hover:text-bone-white transition-colors">
+            <button onclick="openModal('${item.id}')" class="w-full py-1.5 px-3 bg-beige-cream border-2 border-main-black font-norwester text-xs uppercase hover:bg-alert-red hover:text-bone-white transition-colors">
               INSPECT DOSSIER
             </button>
           </div>
